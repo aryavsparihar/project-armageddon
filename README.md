@@ -2,7 +2,7 @@
 
 The website for the monthly build competition run by DevGrowth Club at SMVDU, Katra.
 
-Live at https://aryavsparihar.github.io/project-armageddon/
+Live at https://aryavsparihar.in/project-armageddon/
 
 It is plain HTML, CSS and JavaScript. There is nothing to install or build.
 
