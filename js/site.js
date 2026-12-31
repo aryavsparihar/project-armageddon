@@ -13,6 +13,22 @@
   Promise.all(art.map(function (i) { return i.decode ? i.decode().catch(function () {}) : 0; }))
     .then(function () { root.classList.add("hit"); });
 
+  /* ---- The reel: nothing downloads until someone asks for it ---- */
+  var reel = $("reel"), reelVideo = $("reel-v");
+  if (reel.showModal) {
+    $("reel-open").addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return; // still a normal link for a new tab
+      e.preventDefault();
+      if (!reelVideo.src) reelVideo.src = this.href;
+      reel.showModal();
+      var playing = reelVideo.play();
+      if (playing) playing.catch(function () {}); // the controls are there if autoplay is refused
+    });
+    $("reel-close").addEventListener("click", function () { reel.close(); });
+    reel.addEventListener("click", function (e) { if (e.target === reel) reel.close(); });
+    reel.addEventListener("close", function () { reelVideo.pause(); reelVideo.currentTime = 0; });
+  }
+
   /* ---- Time ---- */
   // ?now=2027-07-15T12:00:00+05:30 pretends it is another date. In a URL the + arrives as a space.
   var offset = (function () {

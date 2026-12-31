@@ -111,6 +111,33 @@ b, strong { font-weight: 600; }
 .go-wrap:focus-within:has(:focus-visible) { outline: 4px solid var(--yellow); outline-offset: 4px; }
 .go-note { font-size: 1rem; line-height: 1.4; }
 
+/* A scrap of newspaper that opens the reel */
+.scrap {
+  --focus: var(--yellow);
+  display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 7px 14px 7px 8px; rotate: -1.2deg;
+  color: var(--ink); text-decoration: none; position: relative; isolation: isolate;
+}
+.scrap::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--cream);
+  clip-path: polygon(0 2%, 12% 0, 31% 3%, 55% 0, 78% 3%, 100% 1%, 99.2% 28%, 100% 55%, 99% 80%, 99.7% 98%, 80% 100%, 58% 97%, 36% 100%, 14% 97.5%, .6% 100%, 0 66%, .8% 34%);
+}
+.scrap img { width: 84px; flex: none; }
+.scrap span { display: grid; gap: 3px; }
+.scrap b { font: 400 1.75rem/1.05 var(--display); text-transform: uppercase; }
+.scrap i { font: 600 1.125rem/1.1 var(--label); }
+.scrap:hover, .scrap:focus-visible { rotate: 0deg; }
+.scrap:hover::before { background: var(--yellow); }
+.scrap:active { translate: 3px 3px; }
+
+/* The reel, as tall as the screen allows */
+.reel { border: 0; padding: 0; margin: auto; max-width: none; max-height: none; background: none; color: var(--cream); overflow: visible; }
+.reel::backdrop { background: rgb(10 10 12 / .94); }
+.reel-in { width: min(100vw, (100vh - 76px) * 9 / 16); width: min(100vw, (100dvh - 76px) * 9 / 16); }
+.reel video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--ink); }
+.reel-x { display: block; margin: 0 0 6px auto; min-height: 48px; padding: 4px 18px; border: 0; background: var(--yellow); color: var(--ink); font: 400 1.25rem/1 var(--display); text-transform: uppercase; cursor: pointer; }
+.reel-x:hover { background: var(--cream); }
+html:has(.reel[open]) { overflow: hidden; }
+
 @media (max-width: 359px) { .clock { font-size: 2.125rem; gap: 10px; } }
 
 @media (min-width: 600px) {
@@ -126,7 +153,7 @@ b, strong { font-weight: 600; }
 /* Wide screens: the poster turned on its side. PROJECT / headline / 2027 read straight across. */
 @media (min-width: 900px) and (min-aspect-ratio: 5/4) {
   .art {
-    --h: clamp(420px, 100svh - clamp(214px, 14.6vw, 290px), 900px);
+    --h: clamp(420px, 100svh - clamp(248px, 15.8vw, 300px), 900px);
     --y0: 100;
     --lift: 46;
     --end: 1040;

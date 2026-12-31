@@ -116,6 +116,7 @@ If the address ever changes, update the four full `https://` links in the `<head
 | `data/rounds.json` | Round dates, used for the countdown and the year strip |
 | `data/results.json` | Rankings, Project of the Half and champions |
 | `RULES.md` | The official rules. If they change, update `index.html` to match |
+| `video/reel.mp4` | The 20-second reel behind the "Click this" button. It has no dates in it, so it stays right all year |
 | `css/`, `js/`, `img/`, `fonts/` | Styles, script, artwork and fonts |
 
 The fonts are Anton, Barlow and Barlow Condensed, under the SIL Open Font License. The licences are in `fonts/`.

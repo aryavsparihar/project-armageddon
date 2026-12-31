@@ -73,6 +73,10 @@ setTimeout(function () { document.documentElement.classList.add("hit"); }, 2000)
     <div class="go-block">
       <div class="go-wrap"><a class="go" id="go" href="#rules">See the rules</a></div>
       <p class="go-note" id="go-note">The submission link is posted with each round's announcement.</p>
+      <a class="scrap" id="reel-open" href="video/reel.mp4">
+        <img src="img/reel-thumb.webp" alt="" width="240" height="200">
+        <span><b>Click this</b> <i>The story so far.<br>20 sec, sound on.</i></span>
+      </a>
     </div>
   </div>
 </header>
@@ -299,5 +303,13 @@ setTimeout(function () { document.documentElement.classList.add("hit"); }, 2000)
     <li><a href="https://www.linkedin.com/company/dev-growth-smvdu">LinkedIn</a></li>
   </ul>
 </footer>
+
+<dialog class="reel" id="reel" aria-label="The story so far, a 20-second video">
+  <div class="reel-in">
+    <button class="reel-x" id="reel-close" type="button">Close</button>
+    <video id="reel-v" controls playsinline preload="none" width="720" height="1280" aria-describedby="reel-d"></video>
+    <p class="vh" id="reel-d">Music, no speech. Newspaper clippings about ANANTA 2026, a six-week innovation hackathon at SMVDU, land one after another. The top three were NH44 RouteGuard, Hunar Link and Health Speak AI. Then the Project Armageddon poster slams in: 11 rounds, one project a month, and prizes for the top three of the year.</p>
+  </div>
+</dialog>
 </body>
 </html>
