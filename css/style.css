@@ -167,7 +167,7 @@ b, strong { font-weight: 600; }
   .js:not(.hit) .art :is(.headline, .burst, .logo) { visibility: visible; }
 }
 @keyframes slam { from { transform: scale(2.6) rotate(-3deg); opacity: 0; } 30% { opacity: 1; } to { transform: none; } }
-@keyframes blast { from { scale: .12; } to { scale: 1; } }
+@keyframes blast { from { scale: 0; } to { scale: 1; } }
 @keyframes show { from { visibility: hidden; } to { visibility: visible; } }
 @keyframes shake {
   0%, 100% { transform: none; }
