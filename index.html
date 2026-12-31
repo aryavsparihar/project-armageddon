@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Armageddon 2027 | DevGrowth Club, SMVDU</title>
+<meta name="description" content="One project a month, all year. The monthly build competition run by DevGrowth Club at SMVDU, Katra. See the rounds, the rules and how scoring works.">
+<link rel="canonical" href="https://aryavsparihar.github.io/project-armageddon/">
+<meta name="theme-color" content="#C70F0A">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Armageddon 2027">
+<meta property="og:title" content="Project Armageddon 2027">
+<meta property="og:description" content="One project a month. All year. The monthly build competition by DevGrowth Club, SMVDU, Katra.">
+<meta property="og:url" content="https://aryavsparihar.github.io/project-armageddon/">
+<meta property="og:image" content="https://aryavsparihar.github.io/project-armageddon/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Armageddon 2027 in cracked yellow lettering over an explosion with the Dev Growth logo in its centre">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Project Armageddon 2027">
+<meta name="twitter:description" content="One project a month. All year. The monthly build competition by DevGrowth Club, SMVDU, Katra.">
+<meta name="twitter:image" content="https://aryavsparihar.github.io/project-armageddon/img/share.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<script>
+/* Hold the hero art for the opening hit, but never for longer than two seconds. */
+document.documentElement.className = "js";
+setTimeout(function () { document.documentElement.classList.add("hit"); }, 2000);
+</script>
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/headline.svg" as="image">
+<link rel="stylesheet" href="css/style.css">
+<script src="config.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#rules">Skip to the rules</a>
+
+<header class="hero">
+  <h1 class="vh">Project Armageddon 2027</h1>
+  <div class="art" aria-hidden="true">
+    <div class="dots"></div>
+    <img class="burst" src="img/burst.svg" alt="" width="1400" height="1160">
+    <img class="ridge" src="img/ridge.svg" alt="" width="2400" height="420">
+    <span class="word word-l">Project</span>
+    <span class="word word-r">2027</span>
+    <span class="club">DevGrowth Club<br>SMVDU, Katra</span>
+    <img class="headline" src="img/headline.svg" alt="" width="1028" height="617">
+    <div class="grain"></div>
+    <img class="logo" src="img/logo.webp" alt="" width="900" height="700">
+  </div>
+
+  <div class="bill">
+    <div>
+      <p class="tagline"><span>One project a month.</span> <span>All year.</span></p>
+      <p class="what">The monthly build competition run by DevGrowth Club at SMVDU, Katra.</p>
+    </div>
+    <div class="now">
+      <p class="status" id="status">11 rounds in 2027.</p>
+      <p class="closes" id="closes">Each one closes at 11:59 pm IST on the last day of its month. December closes on the 15th.</p>
+      <p class="clock" id="clock" role="timer" hidden>
+        <span><b data-t="d">0</b><i>days</i></span>
+        <span><b data-t="h">00</b><i>hrs</i></span>
+        <span><b data-t="m">00</b><i>min</i></span>
+        <span><b data-t="s">00</b><i>sec</i></span>
+      </p>
+    </div>
+    <div class="go-block">
+      <div class="go-wrap"><a class="go" id="go" href="#rules">See the rules</a></div>
+      <p class="go-note" id="go-note">The submission link is posted with each round's announcement.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="sec sec-yellow torn" id="how" aria-labelledby="how-t">
+  <h2 class="title" id="how-t" style="--em:5.45">How it works</h2>
+  <ol class="steps">
+    <li>
+      <h3>Build it</h3>
+      <p>Web, mobile, AI, games, tools, automation, hardware with code. Go alone or in a team of up to four.</p>
+    </li>
+    <li>
+      <h3>Submit it</h3>
+      <p>Send your code, a README and a live link or demo video before the round closes. 11:59 pm means 11:59 pm.</p>
+    </li>
+    <li>
+      <h3>Demo it</h3>
+      <p>Show it running at that month's club session. Summer projects get their turn in August.</p>
+    </li>
+    <li>
+      <h3>Get ranked</h3>
+      <p>At least three judges score it out of 100, and the ranking goes up about a week after the round closes.</p>
+    </li>
+  </ol>
+  <p class="after">Missed a month? You're not out. Join or come back in any round.</p>
+</section>
+
+<section class="sec sec-ink jag" id="year" aria-labelledby="year-t">
+  <h2 class="title" id="year-t" style="--em:3.4">The year</h2>
+  <p class="lede">11 rounds, one a month, except June and July, which count as one. Every round closes at 11:59 pm IST.</p>
+
+  <div id="picker" hidden>
+    <div class="strip" id="strip" role="group" aria-label="Pick a round to see its dates"></div>
+    <div class="pick" id="pick" aria-live="polite">
+      <div>
+        <h3 id="pick-t"></h3>
+        <p class="state" id="pick-s"></p>
+      </div>
+      <dl>
+        <div><dt>Opens</dt><dd id="pick-o"></dd></div>
+        <div><dt>Closes</dt><dd id="pick-c"></dd></div>
+        <div><dt>Ranking posted by</dt><dd id="pick-r"></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="marks">
+    <div class="mark mark-1">
+      <h3>January to July: recognised in August</h3>
+      <p>The first-ranked project from each round is recognised in front of the whole community, and the judges name one of them Project of the Half.</p>
+    </div>
+    <div class="mark mark-2">
+      <h3>August to December: recognised in December</h3>
+      <p>Same deal for the second half, alongside the December ranking on 22 December.</p>
+    </div>
+  </div>
+
+  <div class="final">
+    <h3>31 December</h3>
+    <p>The top three projects of 2027 are announced, with prizes and surprises. The 11 round winners are the finalists, and they can keep improving their work until 26 December.</p>
+  </div>
+
+  <details class="all" id="all-dates" open>
+    <summary>Every date in one table</summary>
+    <table>
+      <thead><tr><th scope="col">Round</th><th scope="col">Opens</th><th scope="col">Closes, 11:59 pm IST</th><th scope="col">Ranking by</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">1</th><td><time datetime="2027-01-01T00:00:00+05:30">1 January</time></td><td><time datetime="2027-01-31T23:59:00+05:30">31 January</time></td><td><time datetime="2027-02-07">7 February</time></td></tr>
+          <tr><th scope="row">2</th><td><time datetime="2027-02-01T00:00:00+05:30">1 February</time></td><td><time datetime="2027-02-28T23:59:00+05:30">28 February</time></td><td><time datetime="2027-03-07">7 March</time></td></tr>
+          <tr><th scope="row">3</th><td><time datetime="2027-03-01T00:00:00+05:30">1 March</time></td><td><time datetime="2027-03-31T23:59:00+05:30">31 March</time></td><td><time datetime="2027-04-07">7 April</time></td></tr>
+          <tr><th scope="row">4</th><td><time datetime="2027-04-01T00:00:00+05:30">1 April</time></td><td><time datetime="2027-04-30T23:59:00+05:30">30 April</time></td><td><time datetime="2027-05-07">7 May</time></td></tr>
+          <tr><th scope="row">5</th><td><time datetime="2027-05-01T00:00:00+05:30">1 May</time></td><td><time datetime="2027-05-31T23:59:00+05:30">31 May</time></td><td><time datetime="2027-06-07">7 June</time></td></tr>
+          <tr><th scope="row">6</th><td><time datetime="2027-06-01T00:00:00+05:30">1 June</time></td><td><time datetime="2027-07-31T23:59:00+05:30">31 July</time></td><td><time datetime="2027-08-07">7 August</time></td></tr>
+          <tr><th scope="row">7</th><td><time datetime="2027-08-01T00:00:00+05:30">1 August</time></td><td><time datetime="2027-08-31T23:59:00+05:30">31 August</time></td><td><time datetime="2027-09-07">7 September</time></td></tr>
+          <tr><th scope="row">8</th><td><time datetime="2027-09-01T00:00:00+05:30">1 September</time></td><td><time datetime="2027-09-30T23:59:00+05:30">30 September</time></td><td><time datetime="2027-10-07">7 October</time></td></tr>
+          <tr><th scope="row">9</th><td><time datetime="2027-10-01T00:00:00+05:30">1 October</time></td><td><time datetime="2027-10-31T23:59:00+05:30">31 October</time></td><td><time datetime="2027-11-07">7 November</time></td></tr>
+          <tr><th scope="row">10</th><td><time datetime="2027-11-01T00:00:00+05:30">1 November</time></td><td><time datetime="2027-11-30T23:59:00+05:30">30 November</time></td><td><time datetime="2027-12-07">7 December</time></td></tr>
+          <tr><th scope="row">11</th><td><time datetime="2027-12-01T00:00:00+05:30">1 December</time></td><td><time datetime="2027-12-15T23:59:00+05:30">15 December</time></td><td><time datetime="2027-12-22">22 December</time></td></tr>
+      </tbody>
+    </table>
+  </details>
+</section>
+
+<section id="summer" class="summer" aria-labelledby="summer-t">
+  <div class="summer-art">
+    <div class="sun"></div>
+    <img class="ridge" src="img/ridge.svg" alt="" width="2400" height="420" loading="lazy">
+    <div class="grain"></div>
+    <h3 id="summer-t">Jun + Jul</h3>
+  </div>
+  <div class="summer-info">
+    <div>
+      <p class="sub">Two months. One bigger build.</p>
+      <p>College is closed, so June and July are one long round. You get twice the time, so build something you couldn't finish in a month. You present it in August, when everyone is back on campus.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Round 6 opens</dt><dd>1 June</dd></div>
+      <div><dt>Closes</dt><dd>31 July, 11:59 pm IST</dd></div>
+      <div><dt>Ranking posted</dt><dd>7 August</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec sec-cream torn" id="scoring" aria-labelledby="scoring-t">
+  <h2 class="title" id="scoring-t" style="--em:3.16">Scoring</h2>
+  <p class="lede">Each judge marks your project out of 100. Your score is the average across judges.</p>
+
+  <div class="bar" aria-hidden="true">
+    <div class="seg f1" style="--p:25"><b>25</b><span>Works as intended</span></div>
+    <div class="seg f2" style="--p:20"><b>20</b><span>Usefulness</span></div>
+    <div class="seg f3" style="--p:20"><b>20</b><span>Technical skill</span></div>
+    <div class="seg f4" style="--p:15"><b>15</b><span>Novelty</span></div>
+    <div class="seg f5" style="--p:10"><b>10</b><span>Ease of use</span></div>
+    <div class="seg f6" style="--p:10"><b>10</b><span>Demo and README</span></div>
+  </div>
+
+  <ul class="crit">
+    <li><div class="pts f1" aria-hidden="true">25</div><h3>Works as intended<span class="vh">, 25 points</span></h3>
+      <dl><div><dt>Full marks</dt><dd>The main features run without breaking</dd></div><div><dt>Low marks</dt><dd>It won't run, or only a mock-up exists</dd></div></dl></li>
+    <li><div class="pts f2" aria-hidden="true">20</div><h3>Usefulness<span class="vh">, 20 points</span></h3>
+      <dl><div><dt>Full marks</dt><dd>Solves a real problem for people you can name</dd></div><div><dt>Low marks</dt><dd>No clear user or purpose</dd></div></dl></li>
+    <li><div class="pts f3" aria-hidden="true">20</div><h3>Technical skill<span class="vh">, 20 points</span></h3>
+      <dl><div><dt>Full marks</dt><dd>Sound structure, readable code, a hard part handled well</dd></div><div><dt>Low marks</dt><dd>Mostly an unchanged tutorial or template</dd></div></dl></li>
+    <li><div class="pts f4" aria-hidden="true">15</div><h3>Novelty<span class="vh">, 15 points</span></h3>
+      <dl><div><dt>Full marks</dt><dd>A unique idea, or a take on an old one that nobody has tried</dd></div><div><dt>Low marks</dt><dd>A copy of something that exists</dd></div></dl></li>
+    <li><div class="pts f5" aria-hidden="true">10</div><h3>Ease of use<span class="vh">, 10 points</span></h3>
+      <dl><div><dt>Full marks</dt><dd>A first-time user manages without help</dd></div><div><dt>Low marks</dt><dd>Users get stuck at the first step</dd></div></dl></li>
+    <li><div class="pts f6" aria-hidden="true">10</div><h3>Demo and README<span class="vh">, 10 points</span></h3>
+      <dl><div><dt>Full marks</dt><dd>Anyone can understand it and set it up</dd></div><div><dt>Low marks</dt><dd>No demo, or no setup steps</dd></div></dl></li>
+  </ul>
+</section>
+
+<section class="sec sec-ink rules jag" id="rules" aria-labelledby="rules-t" tabindex="-1">
+  <h2 class="title" id="rules-t" style="--em:3.82">The rules</h2>
+  <div class="rules-grid">
+    <div>
+      <h3 class="sub">Who can enter, and with what</h3>
+      <ul class="plain">
+        <li>Enter alone or in a team of up to four. One project per person per round.</li>
+        <li>Any kind of software project counts: web, mobile, AI, games, tools, automation, hardware with code.</li>
+        <li>Start something new, or add a major update to an older project. For an update, list what you built this round, because only that is scored.</li>
+        <li>Libraries, templates and AI tools are allowed. Say in the README which ones you used and for what.</li>
+        <li>Missing a round doesn't put you out. You can join or return in any round.</li>
+      </ul>
+    </div>
+    <div class="need">
+      <h3 class="sub">Four things or it's not an entry</h3>
+      <ol>
+        <li><b aria-hidden="true">1</b><span>The project's name and one line on what it does</span></li>
+        <li><b aria-hidden="true">2</b><span>A link to the code</span></li>
+        <li><b aria-hidden="true">3</b><span>A live link, or a demo video of up to three minutes</span></li>
+        <li><b aria-hidden="true">4</b><span>A README with setup steps</span></li>
+      </ol>
+      <p class="link-note">The submission link is posted with each round's announcement.</p>
+    </div>
+  </div>
+  <div class="judging">
+    <h3 class="sub">Judging and ties</h3>
+    <div class="judging-grid">
+      <div>
+        <h4>Every round</h4>
+        <p>At least three judges score every entry. A judge never scores their own project or their team's.</p>
+      </div>
+      <div>
+        <h4>If scores tie</h4>
+        <p>The project with more points for "Works as intended" ranks higher, then the one with more for "Usefulness". If they are still level, they share the rank.</p>
+      </div>
+      <div>
+        <h4>The final</h4>
+        <p>The 11 round winners are the finalists. Judges score them again side by side with the same rubric, as each project stands on 26 December 2027. The three highest scores win.</p>
+      </div>
+      <div>
+        <h4>One place each</h4>
+        <p>A person or team can take only one of the three places.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-yellow torn jag-down" id="rankings" aria-labelledby="rankings-t">
+  <h2 class="title" id="rankings-t" style="--em:3.66">Rankings</h2>
+  <div id="rankings-empty" class="board board-empty">
+    <div>
+      <p class="big">Nobody's on the board yet.</p>
+      <p class="say" id="rankings-say">The Round 1 ranking will be posted by 7 February.</p>
+    </div>
+    <ul class="lines" aria-hidden="true"><li>1</li><li>2</li><li>3</li></ul>
+  </div>
+  <div id="rankings-live" hidden>
+    <div class="tabs" id="tabs" role="group" aria-label="Pick a round's ranking"></div>
+    <h3 class="vh" id="board-t" aria-live="polite"></h3>
+    <ul class="board" id="board"></ul>
+  </div>
+  <div class="halves" id="halves" hidden></div>
+</section>
+
+<section class="sec sec-red champs" id="champions" aria-labelledby="champions-t" tabindex="-1">
+  <div class="dots" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="champs-in">
+    <h2 class="title" id="champions-t" style="--em:4.5">Champions</h2>
+    <ol class="podium" id="podium">
+      <li class="place p1" data-place="1"><div class="n" aria-label="First place">1<small>st</small></div><div><h3>Unclaimed</h3></div></li>
+      <li class="place p2" data-place="2"><div class="n" aria-label="Second place">2<small>nd</small></div><div><h3>Unclaimed</h3></div></li>
+      <li class="place p3" data-place="3"><div class="n" aria-label="Third place">3<small>rd</small></div><div><h3>Unclaimed</h3></div></li>
+    </ol>
+    <div class="title-note">
+      <h3 class="sub">Win it, then defend it</h3>
+      <p>The top three of 2027 carry the title into 2028 as defending champions. They get no extra points. They defend it by entering and being scored like everyone else.</p>
+    </div>
+  </div>
+  <div class="ridge-box"><img class="ridge" src="img/ridge.svg" alt="" width="2400" height="420" loading="lazy"></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img src="img/logo.webp" alt="Dev Growth logo" width="900" height="700" loading="lazy">
+  <p class="who">DevGrowth Club<br>SMVDU, Katra</p>
+  <ul>
+    <li><a href="https://www.instagram.com/devgrowthsmvdu/">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/company/dev-growth-smvdu">LinkedIn</a></li>
+  </ul>
+</footer>
+</body>
+</html>
