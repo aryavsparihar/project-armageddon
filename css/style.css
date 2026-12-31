@@ -72,8 +72,9 @@ b, strong { font-weight: 600; }
   width: calc(1400 * var(--u) * var(--blast, 1)); aspect-ratio: 1400 / 1160;
   left: 50%; top: var(--cy); translate: -50% -50%;
 }
-/* the poster's ridge is taller than the file, so it is scaled up from its base */
-.art .ridge { width: calc(1125 * var(--u)); left: 50%; bottom: calc(-62 * var(--u)); translate: -50.1% 0; scale: 1 1.45; transform-origin: 50% 100%; }
+/* the poster's ridge is taller than the file, so it is scaled up from its base.
+   It stops just under the logo's tip, because the logo only ever sits on black. */
+.art .ridge { width: calc(1125 * var(--u)); left: 50%; bottom: calc(-62 * var(--u)); translate: -50.1% 0; scale: 1 1.24; transform-origin: 50% 100%; }
 .art .headline { width: calc(1028 * var(--u)); left: calc(50% - 514 * var(--u)); top: calc((131 - var(--y0)) * var(--u)); }
 .art .grain { inset: 0; }
 .art .logo { width: calc(500 * var(--u)); left: calc(50% - 250 * var(--u)); top: calc((608 - var(--y0) - var(--lift)) * var(--u)); }
@@ -115,7 +116,7 @@ b, strong { font-weight: 600; }
 @media (min-width: 600px) {
   /* tablets and sideways phones: leave room for the round and the button under the art */
   .art { --u: min(100vw / 1080, max(400px, 100svh - 340px) / 1076); }
-  .art .ridge { width: max(100vw, 1125 * var(--u)); translate: -50% 0; scale: 1; }
+  .art .ridge { width: max(100vw, 1125 * var(--u)); bottom: min(-62 * var(--u), 38 * var(--u) - 7.4vw); translate: -50% 0; scale: 1; }
   .art .word-l { left: max(var(--gutter), 50% - 500 * var(--u)); }
   .art .word-r { right: max(var(--gutter), 50% - 500 * var(--u)); }
   .bill { padding-bottom: 56px; }
@@ -381,7 +382,7 @@ a:hover { text-decoration-thickness: 4px; }
 .entry .score { font: 400 2.25rem/1 var(--display); }
 .entry .score small { font: 600 1.125rem/1 var(--label); }
 .entry .links { display: flex; gap: 8px 22px; flex-wrap: wrap; }
-.entry .links a { display: inline-flex; align-items: center; min-height: 44px; font: 700 1.25rem/1 var(--label); }
+.entry .links a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font: 700 1.25rem/1 var(--label); }
 .entry .side { grid-column: 2; }
 .entry.first { background: var(--ink); color: var(--cream); --focus: var(--yellow); }
 .entry.first .rank, .entry.first .score { color: var(--yellow); }
