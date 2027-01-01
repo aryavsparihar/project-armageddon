@@ -1,6 +1,6 @@
 # Project Armageddon 2027 rules
 
-Build one project a month and demonstrate it at a club session. June and July are one long round, because college is closed. Every project is scored out of 100 and ranked, and the top three of the year win prizes and enter 2028 as defending champions.
+Build one project a month and demonstrate it at a club session. June and July are one long round, because college is closed. Every project is scored out of 100 and ranked, and there are perks every quarter. The top three of the year win exciting prizes and enter 2028 as defending champions.
 
 ## The year
 
@@ -52,8 +52,10 @@ The submission link is posted with each round's announcement. An entry needs fou
 
 **Each round.** At least three judges score every entry. A judge never scores their own project or their team's. If scores tie, the project with more points for "Works as intended" ranks higher, then the one with more for "Usefulness". If they are still level, they share the rank.
 
+**Every quarter.** There are perks in each quarter of the year, on top of the round rankings.
+
 **Twice a year.** The first-ranked project from each round of that half is recognised in front of the whole community: January to July in August, and August to December in December. The judges also name one of them Project of the Half.
 
 **End of the year.** The 11 round winners are the finalists. Judges score them again side by side with the same rubric, as each project stands on 26 December 2027, so finalists can keep improving their work until then. The three highest scores win. A person or team can take only one of the three places.
 
-**Defending champions.** The top three carry the title into 2028. They get no extra points: they defend it by entering and being scored like everyone else.
+**Defending champions.** The top three win exciting prizes and carry the title into 2028. They get no extra points: they defend it by entering and being scored like everyone else.
